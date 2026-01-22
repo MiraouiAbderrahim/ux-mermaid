@@ -1,5 +1,5 @@
 {
-    "name": "symfony/ux-mermaid",
+    "name": "miraoui-abderrahim/ux-mermaid",
     "type": "symfony-bundle",
     "description": "Symfony UX Mermaid integration",
     "license": "MIT",
