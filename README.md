@@ -5,7 +5,7 @@ Symfony UX Mermaid integration.
 ## Installation
 
 ```bash
-composer require symfony/ux-mermaid
+composer require miraoui-abderrahim/ux-mermaid
 ```
 
 ## Usage
