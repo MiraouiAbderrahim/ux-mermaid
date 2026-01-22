@@ -1,0 +1,13 @@
+{
+    "name": "symfony/ux-mermaid",
+    "version": "1.0.0",
+    "description": "Symfony UX Mermaid integration",
+    "license": "MIT",
+    "main": "assets/src/controller.js",
+    "peerDependencies": {
+        "@hotwired/stimulus": "^3.0.0"
+    },
+    "dependencies": {
+        "mermaid": "^10.0.0"
+    }
+}
